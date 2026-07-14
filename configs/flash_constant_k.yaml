@@ -1,0 +1,4 @@
+formulation: both_norm_drop_last_balance
+F: 1.0
+default_components: [2, 3, 5, 10]
+

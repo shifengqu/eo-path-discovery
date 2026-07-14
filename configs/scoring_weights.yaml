@@ -1,0 +1,6 @@
+structure: 1.0
+physics: 1.0
+init: 1.0
+numerical: 1.0
+small_block_threshold: 5
+
